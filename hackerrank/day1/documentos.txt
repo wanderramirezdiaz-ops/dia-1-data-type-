@@ -1,0 +1,48 @@
+Objetivo
+
+Hoy vamos a trabajar con tipos de datos. Revisa la pestaña Tutorial para encontrar material de aprendizaje y un video instructivo.
+
+Tarea
+
+Completa el código en el editor. Las variables i, d y s ya están declaradas e inicializadas. Debes hacer lo siguiente:
+
+Declarar 3 variables:
+Una de tipo int (entero).
+Una de tipo double (decimal).
+Una de tipo String (cadena de texto).
+Leer 3 líneas de entrada estándar (stdin) en el siguiente orden:
+Un entero.
+Un número decimal (double).
+Una cadena de texto (String).
+Usar el operador + para realizar las siguientes operaciones:
+Imprimir la suma de i y el entero leído en una nueva línea.
+Imprimir la suma de d y el decimal leído, mostrando un solo decimal, en una nueva línea.
+Concatenar s con la cadena de texto leída e imprimir el resultado en una nueva línea.
+
+Nota: Si el lenguaje que utilizas no permite usar el operador + para concatenar cadenas (por ejemplo, C), simplemente imprime una cadena seguida de la otra en la misma línea. La cadena que ya viene en el editor debe imprimirse primero y, justo después, la cadena leída como entrada.
+
+Formato de entrada
+La primera línea contiene un número entero que debes sumar con i.
+La segunda línea contiene un número decimal (double) que debes sumar con d.
+La tercera línea contiene una cadena de texto que debes concatenar con s.
+Formato de salida
+
+Imprime:
+
+La suma de los dos enteros.
+La suma de los dos números decimales, mostrando 1 decimal.
+La concatenación de las dos cadenas de texto.
+Ejemplo de entrada
+12
+4.0
+is the best place to learn and practice coding!
+Ejemplo de salida
+16
+8.0
+HackerRank is the best place to learn and practice coding!
+
+En este ejemplo:
+
+i = 4, por lo que 4 + 12 = 16.
+d = 4.0, por lo que 4.0 + 4.0 = 8.0.
+s = "HackerRank ", por lo que al concatenarlo con "is the best place to learn and practice coding!" se obtiene:
